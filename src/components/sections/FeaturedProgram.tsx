@@ -56,8 +56,8 @@ export default function FeaturedProgram() {
           </p>
         </div>
 
-        {/* 8 Industries Grid */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+        {/* 8 Industries Grid - perfectly responsive on small & large screens */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
           {industries.map((ind, index) => {
             const Icon = ind.icon;
             return (
@@ -66,24 +66,24 @@ export default function FeaturedProgram() {
                 initial={{ opacity: 0, y: 25 }}
                 animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 25 }}
                 transition={{ duration: 0.5, delay: index * 0.08 }}
-                className="group p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-[#008D9B] hover:bg-white/10 transition-all duration-300 flex flex-col items-center text-center relative overflow-hidden"
+                className="group p-5 sm:p-6 rounded-2xl bg-white/[0.04] border border-white/10 hover:border-[#008D9B] hover:bg-white/[0.08] transition-all duration-300 flex flex-col items-center text-center relative overflow-hidden"
               >
-                <div className="w-14 h-14 rounded-2xl bg-[#008D9B]/20 border border-[#008D9B]/30 flex items-center justify-center text-[#00B4D8] group-hover:text-[#FDB813] group-hover:scale-110 transition-all duration-300 mb-4">
-                  <Icon size={26} />
+                <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-[#008D9B]/20 border border-[#008D9B]/30 flex items-center justify-center text-[#00B4D8] group-hover:text-[#FDB813] group-hover:scale-110 transition-all duration-300 mb-3 sm:mb-4">
+                  <Icon size={24} className="sm:w-[26px] sm:h-[26px]" />
                 </div>
                 
-                <h3 className="text-base font-bold text-white group-hover:text-[#FDB813] transition-colors mb-2">
+                <h3 className="text-sm sm:text-base font-bold text-white group-hover:text-[#FDB813] transition-colors mb-1.5 sm:mb-2">
                   {ind.name}
                 </h3>
                 
-                <p className="text-xs text-white/60 leading-relaxed font-normal">
+                <p className="text-[11px] sm:text-xs text-white/60 leading-relaxed font-normal">
                   {ind.desc}
                 </p>
 
-                <div className="mt-4 pt-3 border-t border-white/5 w-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                  <span className="text-[11px] font-semibold text-[#00B4D8] flex items-center gap-1">
+                <div className="mt-3 sm:mt-4 pt-3 border-t border-white/5 w-full flex items-center justify-center opacity-100 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity">
+                  <Link href="/industries" className="text-[11px] font-semibold text-[#00B4D8] flex items-center gap-1 hover:text-[#FDB813]">
                     Explore Solutions <ArrowRight size={12} />
-                  </span>
+                  </Link>
                 </div>
               </motion.div>
             );

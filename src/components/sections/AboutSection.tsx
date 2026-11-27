@@ -38,7 +38,7 @@ export default function AboutSection() {
               <span className="text-xs font-bold tracking-[0.3em] text-[#008D9B] uppercase">About Ignitio</span>
             </div>
 
-            <div className="relative h-[480px] md:h-[540px] w-full rounded-3xl overflow-hidden shadow-2xl border border-gray-100 group">
+            <div className="relative h-[320px] sm:h-[420px] md:h-[540px] w-full rounded-3xl overflow-hidden shadow-2xl border border-gray-100 group">
               <Image 
                 src="/about-section-image.png"
                 alt="Ignitio Marketing Solutions Team"
@@ -88,17 +88,18 @@ export default function AboutSection() {
               ))}
             </div>
 
-            <div className="flex items-center gap-6">
+            {/* Mobile-optimized action buttons */}
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full sm:w-auto">
               <Link 
                 href="/about" 
-                className="inline-flex items-center gap-2 px-7 py-3.5 bg-[#008D9B] text-white font-bold text-xs tracking-wider uppercase rounded-full hover:bg-[#07171C] transition-all shadow-md shadow-[#008D9B]/20 group"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 sm:py-3.5 bg-[#008D9B] text-white font-bold text-xs tracking-wider uppercase rounded-full hover:bg-[#07171C] transition-all shadow-md shadow-[#008D9B]/20 group text-center"
               >
                 Discover Our Story
                 <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
               </Link>
               <Link 
                 href="/contact" 
-                className="text-xs font-bold uppercase tracking-wider text-[#07171C] hover:text-[#008D9B] transition-colors pb-1 border-b border-[#07171C]/30 hover:border-[#008D9B]"
+                className="w-full sm:w-auto text-xs font-bold uppercase tracking-wider text-[#07171C] hover:text-[#008D9B] transition-colors py-2 sm:py-1 sm:border-b border-[#07171C]/30 hover:border-[#008D9B] text-center"
               >
                 Talk To Our Experts
               </Link>
