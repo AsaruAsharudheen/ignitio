@@ -76,12 +76,23 @@ export default function ServicesPage() {
                     </div>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                       {service.items.map((item, itemIdx) => (
-                        <div key={itemIdx} className="flex items-center gap-2 text-xs font-semibold text-[#07171C]">
+                        <div
+                          key={itemIdx}
+                          className={`${itemIdx >= 5 ? "hidden sm:flex" : "flex"} items-center gap-2 text-xs font-semibold text-[#07171C]`}
+                        >
                           <CheckCircle2 size={14} className="text-[#008D9B] shrink-0" />
                           <span className="truncate">{item}</span>
                         </div>
                       ))}
                     </div>
+                    {service.items.length > 5 && (
+                      <Link
+                        href={`/services/${service.slug}`}
+                        className="sm:hidden inline-flex items-center gap-1.5 mt-3.5 text-xs font-bold text-[#008D9B] hover:text-[#07171C] transition-colors"
+                      >
+                        + {service.items.length - 5} more specialties in full details <ChevronRight size={13} />
+                      </Link>
+                    )}
                   </div>
                 </div>
 

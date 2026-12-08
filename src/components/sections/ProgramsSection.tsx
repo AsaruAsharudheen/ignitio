@@ -17,6 +17,7 @@ const services = [
   {
     num: "01",
     id: "marketing-branding",
+    slug: "marketing-branding",
     category: "MARKETING & BRANDING",
     icon: Megaphone,
     accentColor: "#008D9B",
@@ -41,6 +42,7 @@ const services = [
   {
     num: "02",
     id: "business-consulting",
+    slug: "business-development",
     category: "BUSINESS DEVELOPMENT & CONSULTING",
     icon: TrendingUp,
     accentColor: "#10B981", // Fresh growth green matching brochure badge
@@ -65,6 +67,7 @@ const services = [
   {
     num: "03",
     id: "it-solutions",
+    slug: "it-solutions",
     category: "IT SOLUTIONS",
     icon: Code2,
     accentColor: "#F59E0B", // Amber gold matching brochure badge
@@ -85,6 +88,7 @@ const services = [
   {
     num: "04",
     id: "event-planning",
+    slug: "event-planner",
     category: "EVENT PLANNER",
     icon: CalendarCheck,
     accentColor: "#008D9B", // Deep Navy / Teal badge
@@ -203,8 +207,11 @@ export default function ProgramsSection() {
                       Included Capabilities:
                     </h4>
                     <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                      {svc.items.map((item) => (
-                        <li key={item} className="flex items-center gap-2 text-xs text-[#07171C]/85 font-medium">
+                      {svc.items.map((item, itemIdx) => (
+                        <li
+                          key={item}
+                          className={`${itemIdx >= 5 ? "hidden sm:flex" : "flex"} items-center gap-2 text-xs text-[#07171C]/85 font-medium`}
+                        >
                           <span 
                             className="w-4 h-4 rounded-full flex items-center justify-center text-white shrink-0"
                             style={{ backgroundColor: svc.accentColor }}
@@ -215,19 +222,30 @@ export default function ProgramsSection() {
                         </li>
                       ))}
                     </ul>
+                    {svc.items.length > 5 && (
+                      <Link
+                        href={`/services/${svc.slug}`}
+                        className="sm:hidden inline-flex items-center gap-1.5 mt-3 text-xs font-bold text-[#008D9B] hover:text-[#07171C] transition-colors"
+                      >
+                        + {svc.items.length - 5} more specialties in full details
+                        <ArrowRight size={12} />
+                      </Link>
+                    )}
                   </div>
                 </div>
 
                 {/* Card CTA Link */}
                 <div className="mt-8 pt-4 border-t border-gray-100 flex items-center justify-between">
                   <Link 
-                    href="/contact"
+                    href={`/services/${svc.slug}`}
                     className="inline-flex items-center gap-2 text-xs font-bold text-[#07171C] group-hover:text-[#008D9B] transition-colors uppercase tracking-wider"
                   >
-                    Discuss This Service
+                    Explore Division Details
                     <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
                   </Link>
-                  <span className="w-2 h-2 rounded-full bg-[#FDB813] opacity-0 group-hover:opacity-100 transition-opacity" />
+                  <span className="text-xs font-bold text-gray-400">
+                    {svc.items.length} Specialties
+                  </span>
                 </div>
               </motion.div>
             );

@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
-import { CheckCircle2, ArrowRight, ArrowLeft, ShieldCheck, Zap, Sparkles } from "lucide-react";
+import { CheckCircle2, ArrowRight, ArrowLeft, ShieldCheck, Zap } from "lucide-react";
 import BackgroundAnimation from "@/components/BackgroundAnimation";
 import { servicesData, ServiceItem } from "@/lib/data";
 
