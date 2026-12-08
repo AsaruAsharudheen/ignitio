@@ -25,6 +25,9 @@ const services = [
     items: [
       "Brand Strategy & Identity",
       "Logo & Graphic Design",
+      "Traditional Marketing",
+      "Digital & Social Media Marketing",
+      "Program-Based Marketing",
       "Social Media Management",
       "Digital Marketing",
       "SEO & Local SEO",
@@ -46,6 +49,11 @@ const services = [
     items: [
       "Business Startup Consulting",
       "Business Registration Support",
+      "Planning",
+      "Organizing",
+      "Staffing",
+      "Financial Arrangement",
+      "Financial Consulting",
       "Business Planning",
       "Sales & Marketing Strategy",
       "Digital Transformation",

@@ -32,6 +32,9 @@ export const servicesData: ServiceItem[] = [
     items: [
       "Brand Strategy & Identity",
       "Logo & Graphic Design",
+      "Traditional Marketing",
+      "Digital & Social Media Marketing",
+      "Program-Based Marketing",
       "Social Media Management",
       "Digital Marketing",
       "SEO & Local SEO",
@@ -71,6 +74,16 @@ export const servicesData: ServiceItem[] = [
           "Review & Reputation Management Acceleration",
           "High-Quality Content & Motion Graphic Storytelling"
         ]
+      },
+      {
+        heading: "Traditional, Digital & Program-Based Marketing",
+        content: "Maximize market penetration by combining high-trust offline media with scalable digital and social media ecosystems and structured campaign programs tailored to specific buyer milestones.",
+        points: [
+          "Traditional Marketing: Print, Outdoor Hoardings, Radio & BTL Activations",
+          "Digital & Social Media Marketing: Full-Funnel Content, Reels & Community Growth",
+          "Program-Based Marketing: Seasonal Drives, Loyalty & Referral Programs",
+          "Integrated Offline-to-Online Attribution & Campaign Tracking"
+        ]
       }
     ],
     deliverables: [
@@ -99,6 +112,11 @@ export const servicesData: ServiceItem[] = [
     items: [
       "Business Startup Consulting",
       "Business Registration Support",
+      "Planning",
+      "Organizing",
+      "Staffing",
+      "Financial Arrangement",
+      "Financial Consulting",
       "Business Planning",
       "Sales & Marketing Strategy",
       "Digital Transformation",
@@ -118,22 +136,33 @@ export const servicesData: ServiceItem[] = [
         ]
       },
       {
-        heading: "Market Research & Strategic Expansion Planning",
-        content: "Expanding regionally or nationwide demands data-backed validation. We identify underserved market niches, analyze buyer purchasing power, and architect scalable franchise systems.",
+        heading: "Management Architecture: Planning, Organizing & Staffing",
+        content: "Strong operational execution relies on clear management structure. We guide businesses in strategic planning, departmental organizing, and talent staffing to build resilient, high-output teams.",
+        points: [
+          "Planning: Short- & Long-Term Strategic Roadmaps & KPI Frameworks",
+          "Organizing: Department Workflows, Hierarchy & Resource Allocation",
+          "Staffing: Role Profiling, Talent Acquisition & Onboarding Systems",
+          "Performance Benchmarking & Accountability Structures"
+        ]
+      },
+      {
+        heading: "Financial Arrangement & Financial Consulting",
+        content: "Capital efficiency determines business longevity. We advise on capital structuring, project funding facilitation, cash flow optimization, and profitability forecasting.",
+        points: [
+          "Financial Arrangement: Project Finance, Term Loans & Investor Readiness",
+          "Financial Consulting: Budgeting, Working Capital & Cost Optimization",
+          "Break-Even Analysis & 5-Year Financial Modeling",
+          "Risk Assessment & Unit Economics Improvement"
+        ]
+      },
+      {
+        heading: "Market Research, Expansion & Corporate Training",
+        content: "Expanding regionally or nationwide demands data-backed validation and a skilled workforce. We identify underserved market niches, architect franchise systems, and train your sales force.",
         points: [
           "Customer Demographics & Competitor Gap Analysis",
           "Franchise Blueprinting & SOP Manual Formulation",
           "B2B Sales Pipeline & Go-To-Market (GTM) Roadmaps",
-          "Digital Operational Transformation for Legacy Businesses"
-        ]
-      },
-      {
-        heading: "Corporate Leadership & Sales Force Training",
-        content: "Equip your workforce with modern negotiation, customer retention, and digital tool competencies that directly drive bottom-line profitability.",
-        points: [
-          "High-Impact Sales Force Negotiation Workshops",
-          "Customer Experience (CX) & Service Standards Training",
-          "Executive Leadership Mentorship Sessions"
+          "High-Impact Sales Negotiation & Executive Leadership Workshops"
         ]
       }
     ],

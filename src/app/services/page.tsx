@@ -75,7 +75,7 @@ export default function ServicesPage() {
                       Core Competencies
                     </div>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                      {service.items.slice(0, 6).map((item, itemIdx) => (
+                      {service.items.map((item, itemIdx) => (
                         <div key={itemIdx} className="flex items-center gap-2 text-xs font-semibold text-[#07171C]">
                           <CheckCircle2 size={14} className="text-[#008D9B] shrink-0" />
                           <span className="truncate">{item}</span>
